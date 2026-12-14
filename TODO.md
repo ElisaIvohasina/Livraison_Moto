@@ -4,12 +4,22 @@
 
 ## Consignes de remplissage
 
-- Ce fichier est à placer à la racine du dépôt Git du groupe, sous le nom `TODO.md`.
-- Cocher chaque case terminée : `[ ]` devient `[x]`.
-- Renseigner la colonne **Statut** : `À faire`, `En cours`, `Fait` ou `Bloqué`.
-- Renseigner la colonne **Qui** avec le prénom de la personne responsable.
-- Faire un commit à chaque étape cochée, puis pousser sur le dépôt (`git push`) afin de rendre l'avancement visible.
-- Indiquer en dernière colonne le point bloquant éventuel ou une remarque courte.
+- Ce fichier est à placer à la racine du dépôt Git du groupe, sous le nom `TODO.md`.## 1. Conception de la base de données
+
+| ✔ | Tâche | Qui | Statut | Remarque |
+|---|---|---|---|---|
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
+| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+
+Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
+
+## 2. Jeu de données de testremarque courte.
 
 ## Identification du groupe
 
@@ -22,8 +32,8 @@
 | Étudiant 2 : numéro étudiant |ETU005007 |
 | Étudiant 2 : user Git | Elisa |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL|
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git | https://github.com/ElisaIvohasina/Livraison_Moto|
+| Date de dernière mise à jour |lts 14 Des 2026 17:03:56 EAT|
 
 ## Avancement global
 
@@ -45,19 +55,19 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [✔] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [✔] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [✔] | Connexion à la base configurée et testée | | À faire | |
-| [✔] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [✔] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004734| À faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU005007 | À faire | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU004734| À faire | |
+| [x] | Connexion à la base configurée et testée | ETU005007| À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme | ETU004734| À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | ETU004734| À faire | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU005007 | À faire | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
