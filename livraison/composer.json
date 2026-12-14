@@ -1,0 +1,15 @@
+{
+    "name": "elisa/livraison",
+    "autoload": {
+        "psr-4": {
+            "Elisa\\Livraison\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Elisa",
+            "email": "ivohasinaelisa@gmail.com"
+        }
+    ],
+    "require": {}
+}
